@@ -133,9 +133,6 @@ Deploy to Vercel, Netlify, or any other hosting service that supports Next.js.
 3. Make your changes
 4. Submit a pull request
 
-## License
-
-MIT License - feel free to use this project for your own vegan activism initiatives!
 
 ## Support
 
